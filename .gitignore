@@ -1,0 +1,6 @@
+.env
+node_modules/
+public/data/*
+testing/
+Dockerfile_base
+package-lock.json
