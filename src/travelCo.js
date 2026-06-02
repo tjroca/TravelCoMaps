@@ -109,8 +109,8 @@ function extractCoordinates(url) {
     // Use the '3d' and '4d' identifiers at the end of the URL to pull coordinates (not the ones after the '@')
     const coordinatesMatch = url.match(/!3d([-+]?[0-9]*\.?[0-9]+)!4d([-+]?[0-9]*\.?[0-9]+)/);
     if (coordinatesMatch) {
-        destinationLatitude = parseFloat(coordinatesMatch[1]);
-        destinationLongitude = parseFloat(coordinatesMatch[2]);
+        let destinationLatitude = parseFloat(coordinatesMatch[1]);
+        let destinationLongitude = parseFloat(coordinatesMatch[2]);
     } else {
         console.error(`Coordinates not found in the URL.\n${url}\n`);
     }
