@@ -1,0 +1,22 @@
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    #map {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 100%;
+    }
+
+    .mapboxgl-popup-content {
+        min-width: 275px;
+        background-color: #2A506E;
+        color: white;
+    }
+
+    .mapboxgl-popup-content a {
+        color: #fff;
+        text-decoration: none;
+    }

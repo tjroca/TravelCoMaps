@@ -4,3 +4,4 @@ public/data/*
 testing/
 Dockerfile_base
 package-lock.json
+docker-compose.yml

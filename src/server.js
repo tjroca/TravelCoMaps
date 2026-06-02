@@ -5,7 +5,7 @@ const travelCo = require("./travelCo.js");
 const app = express();
 
 // Run on first time startup
-travelCo().catch(err => console.error('travelCo startup error:', err));
+// travelCo().catch(err => console.error('travelCo startup error:', err));
 
 // Run at 00:00 every day
 let j = schedule.scheduleJob('0 0 0 * * *', async () => {

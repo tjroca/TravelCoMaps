@@ -46,7 +46,7 @@ function sleep(ms) {
 async function getPages() {
 
     let allDBEntries = [];
-    keep_pulling = true;
+    let keep_pulling = true;
 
     do {
         // Send query to endpoint
