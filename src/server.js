@@ -14,7 +14,7 @@ let j = schedule.scheduleJob('0 0 0 * * *', async () => {
 
 
 app.use((req, res, next) => {
-    res.setHeader("Content-Security-Policy", "frame-ancestors 'self' https://notion.so https://www.notion.so");
+    res.setHeader("Content-Security-Policy", "frame-ancestors 'self' https://notion.so https://www.notion.so https://app.notion.com");
     next();
 });
 
